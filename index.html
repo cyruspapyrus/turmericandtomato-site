@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turmeric &amp; Tomato | Fresh turmeric and tomatoes, Boyds, Maryland</title>
+<meta name="description" content="Fresh turmeric root and all varieties of tomatoes, especially heirloom and grape, from Boyds, Maryland.">
+<link rel="canonical" href="https://turmericandtomato.com/">
+<meta property="og:title" content="Turmeric &amp; Tomato">
+<meta property="og:description" content="Fresh turmeric and all varieties of tomatoes from Boyds, Maryland.">
+<meta property="og:image" content="https://turmericandtomato.com/img/turmeric-root-hero.jpg">
+<meta property="og:url" content="https://turmericandtomato.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #fbf3e0;
+    --paper-deep: #f3e6c6;
+    --ink: #2a1a10;
+    --ink-soft: #5d4a3c;
+    --gold: #e6a312;
+    --tomato: #c2331d;
+    --leaf: #15463b;
+    --leaf-soft: #b9d3c4;
+    --radius: 6px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Figtree", system-ui, sans-serif;
+    font-size: 18px;
+    line-height: 1.55;
+  }
+  img { display: block; max-width: 100%; height: auto; }
+  h1, h2, h3, .wordmark { font-family: "Young Serif", Georgia, serif; font-weight: 400; margin: 0; }
+  p { margin: 0; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  /* top bar */
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-top: 26px; }
+  .wordmark { font-size: 1.5rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+  .wordmark .amp { color: var(--tomato); }
+  .place { font-weight: 500; color: var(--ink-soft); font-size: 1rem; }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: 1fr 1.08fr; gap: 56px; align-items: center; padding-top: 64px; padding-bottom: 96px; }
+  .hero h1 { font-size: clamp(2.7rem, 5.6vw, 4.9rem); line-height: 1.02; letter-spacing: -0.02em; }
+  .hero h1 .t1 { color: #b97a00; }
+  .hero h1 .t2 { color: var(--tomato); }
+  .hero .lede { margin-top: 26px; font-size: 1.25rem; max-width: 30ch; color: var(--ink-soft); }
+  .hero-photo { position: relative; }
+  .hero-photo::before {
+    content: ""; position: absolute; inset: 22px -22px -22px 22px;
+    background: var(--gold); border-radius: var(--radius);
+  }
+  .hero-photo img { position: relative; width: 100%; border-radius: var(--radius); }
+
+  /* turmeric */
+  .turmeric { background: var(--leaf); color: var(--paper); padding: 104px 0; }
+  .turmeric .grid { display: grid; grid-template-columns: 0.9fr 1fr; gap: 72px; align-items: center; }
+  .turmeric .harvest { border-radius: var(--radius); width: 100%; }
+  .turmeric h2 { font-size: clamp(2.2rem, 4.2vw, 3.6rem); line-height: 1.05; color: var(--gold); }
+  .turmeric .body { margin-top: 22px; font-size: 1.2rem; max-width: 34ch; color: #f1e7cf; }
+  .turmeric .body + .body { margin-top: 14px; }
+  .harvest-fig figcaption { font-size: 0.95rem; color: var(--leaf-soft); }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 88px; }
+  .steps img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); background: #0f352c; }
+  .steps figcaption { margin-top: 14px; font-size: 1rem; color: #f1e7cf; }
+  .steps strong { display: block; font-family: "Young Serif", Georgia, serif; font-weight: 400; font-size: 1.4rem; color: var(--gold); margin-bottom: 2px; }
+  .harvest-fig { margin: 0; }
+  .harvest-fig figcaption { margin-top: 12px; }
+  figure { margin: 0; }
+
+  /* tomatoes */
+  .tomatoes { padding: 104px 0 112px; }
+  .tomatoes .head { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: end; }
+  .tomatoes h2 { font-size: clamp(2.2rem, 4.2vw, 3.6rem); line-height: 1.05; color: var(--tomato); }
+  .tomatoes .head p { font-size: 1.2rem; color: var(--ink-soft); max-width: 36ch; }
+  .kinds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 52px; }
+  .kind img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); background: var(--paper-deep); }
+  .kind h3 { font-size: 1.55rem; margin-top: 18px; }
+  .kind p { margin-top: 6px; color: var(--ink-soft); }
+
+  /* footer */
+  .foot { background: var(--tomato); color: var(--paper); padding: 72px 0 64px; }
+  .foot .row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
+  .foot .big { font-family: "Young Serif", Georgia, serif; font-size: clamp(2.4rem, 7vw, 5.4rem); line-height: 1; letter-spacing: -0.02em; }
+  .foot .big .amp { color: #ffd166; }
+  .foot .where { font-size: 1.15rem; font-weight: 500; }
+
+  @media (max-width: 860px) {
+    body { font-size: 17px; }
+    .wrap { padding: 0 20px; }
+    .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 40px; padding-bottom: 72px; }
+    .hero-photo::before { inset: 14px -8px -14px 14px; }
+    .turmeric, .tomatoes { padding: 72px 0; }
+    .turmeric .grid { grid-template-columns: 1fr; gap: 40px; }
+    .tomatoes .head { grid-template-columns: 1fr; gap: 16px; }
+    .kinds { grid-template-columns: 1fr; gap: 36px; margin-top: 36px; }
+    .kind img { aspect-ratio: 4 / 3; }
+    .steps { grid-template-columns: 1fr 1fr; gap: 28px 16px; margin-top: 56px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="wordmark" href="/">Turmeric <span class="amp">&amp;</span> Tomato</a>
+  <span class="place">Boyds, Maryland</span>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1><span class="t1">Fresh turmeric.</span><br><span class="t2">Every kind of tomato.</span></h1>
+      <p class="lede">Fresh turmeric root and all varieties of tomatoes, especially heirloom and grape. From Boyds, Maryland.</p>
+    </div>
+    <div class="hero-photo">
+      <img src="img/turmeric-root-hero.jpg" width="1600" height="1200" alt="A big hand of fresh turmeric root, orange and gold, standing in a green glass">
+    </div>
+  </section>
+
+  <section class="turmeric" id="turmeric">
+    <div class="wrap grid">
+      <figure class="harvest-fig">
+        <img class="harvest" src="img/turmeric-harvest.jpg" width="1200" height="1600" loading="lazy" alt="A man holding a tray of fresh turmeric root">
+        <figcaption>A tray of fresh turmeric, cleaned and ready.</figcaption>
+      </figure>
+      <div>
+        <h2>Fresh turmeric</h2>
+        <p class="body">Whole turmeric root, not the powder from a store shelf. Bright orange all the way through.</p>
+        <p class="body">Grate it fresh into rice, soup or tea. Or do what we do: slice it, dry it and grind it.</p>
+      </div>
+    </div>
+    <div class="wrap steps">
+      <figure>
+        <img src="img/turmeric-whole-root.jpg" width="1050" height="1400" loading="lazy" alt="A whole hand of fresh turmeric root on a white counter">
+        <figcaption><strong>Whole root</strong>Just as it comes, fingers and all.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/turmeric-sliced.jpg" width="1050" height="1400" loading="lazy" alt="Thin slices of fresh turmeric, deep orange inside">
+        <figcaption><strong>Sliced</strong>Deep orange inside.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/turmeric-dried.jpg" width="1050" height="1400" loading="lazy" alt="Dried turmeric slices in a container">
+        <figcaption><strong>Dried</strong>Slices dried until they snap.</figcaption>
+      </figure>
+      <figure>
+        <img src="img/turmeric-powder.jpg" width="1050" height="1400" loading="lazy" alt="A glass jar of ground turmeric powder with a spoon and a strainer">
+        <figcaption><strong>Ground</strong>Ground and sifted into powder.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="tomatoes" id="tomatoes">
+    <div class="wrap">
+      <div class="head">
+        <h2>Tomatoes, all varieties</h2>
+        <p>Red, yellow, orange, striped and nearly black. Heirloom and grape tomatoes most of all.</p>
+      </div>
+      <div class="kinds">
+        <div class="kind">
+          <img src="https://images.unsplash.com/photo-1567375698463-b8dabb1319cf?w=1100&q=75&auto=format&fit=crop" loading="lazy" alt="Heirloom tomatoes in many colors and sizes">
+          <h3>All varieties</h3>
+          <p>Big and small, in every color a tomato comes in.</p>
+        </div>
+        <div class="kind">
+          <img src="https://images.unsplash.com/photo-1600404881791-40f8d8bd3e5d?w=900&q=75&auto=format&fit=crop" loading="lazy" alt="Red and yellow heirloom tomatoes">
+          <h3>Heirloom</h3>
+          <p>Ribbed, heavy and full of flavor. Slice them thick.</p>
+        </div>
+        <div class="kind">
+          <img src="https://images.unsplash.com/photo-1615393246646-5d00bd3ba0f2?w=900&q=75&auto=format&fit=crop" loading="lazy" alt="A pile of small red and yellow grape tomatoes">
+          <h3>Grape</h3>
+          <p>Small, sweet and firm. Eat them by the handful.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap row">
+    <div class="big">Turmeric <span class="amp">&amp;</span> Tomato</div>
+    <div class="where">Boyds, Maryland</div>
+  </div>
+</footer>
+
+</body>
+</html>
