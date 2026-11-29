@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Turmeric &amp; Tomato | Fresh turmeric and tomatoes, Boyds, Maryland</title>
-<meta name="description" content="Fresh turmeric root and all varieties of tomatoes, especially heirloom and grape, from Boyds, Maryland.">
+<meta name="description" content="Fresh organic turmeric root, ready now in limited batches, and tomato pre-orders for summer. Pickup in Boyds, Maryland.">
 <link rel="canonical" href="https://turmericandtomato.com/">
 <meta property="og:title" content="Turmeric &amp; Tomato">
-<meta property="og:description" content="Fresh turmeric and all varieties of tomatoes from Boyds, Maryland.">
+<meta property="og:description" content="Fresh organic turmeric, ready now. Tomato pre-orders for summer. Boyds, Maryland.">
 <meta property="og:image" content="https://turmericandtomato.com/img/og.jpg">
 <meta property="og:url" content="https://turmericandtomato.com/">
 <meta property="og:type" content="website">
@@ -29,7 +29,7 @@
     --radius: 6px;
   }
   * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
   body {
     margin: 0;
     background: var(--paper);
@@ -41,7 +41,20 @@
   img { display: block; max-width: 100%; height: auto; }
   h1, h2, h3, .wordmark { font-family: "Young Serif", Georgia, serif; font-weight: 400; margin: 0; }
   p { margin: 0; }
+  figure { margin: 0; }
   .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+
+  .btn {
+    display: inline-block; font: 600 1.05rem/1.2 "Figtree", system-ui, sans-serif;
+    padding: 15px 26px; border-radius: var(--radius); border: 0; cursor: pointer; text-decoration: none;
+  }
+  .btn-red { background: var(--tomato); color: var(--paper); }
+  .btn-red:hover { background: #a82a16; }
+  .btn-gold { background: var(--gold); color: var(--ink); }
+  .btn-gold:hover { background: #f0b22a; }
+  .btn:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--ink); outline-offset: 2px;
+  }
 
   /* top bar */
   .top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-top: 26px; }
@@ -54,7 +67,8 @@
   .hero h1 { font-size: clamp(2.7rem, 5.6vw, 4.9rem); line-height: 1.02; letter-spacing: -0.02em; }
   .hero h1 .t1 { color: #b97a00; }
   .hero h1 .t2 { color: var(--tomato); }
-  .hero .lede { margin-top: 26px; font-size: 1.25rem; max-width: 30ch; color: var(--ink-soft); }
+  .hero .lede { margin-top: 26px; font-size: 1.25rem; max-width: 31ch; color: var(--ink-soft); }
+  .hero .btn { margin-top: 30px; }
   .hero-photo { position: relative; padding: 0 5%; }
   .hero-photo::before {
     content: ""; position: absolute; left: 0; right: 0; bottom: 0; top: 24%;
@@ -69,20 +83,56 @@
   .turmeric h2 { font-size: clamp(2.2rem, 4.2vw, 3.6rem); line-height: 1.05; color: var(--gold); }
   .turmeric .body { margin-top: 22px; font-size: 1.2rem; max-width: 34ch; color: #f1e7cf; }
   .turmeric .body + .body { margin-top: 14px; }
-  .harvest-fig figcaption { font-size: 0.95rem; color: var(--leaf-soft); }
+  .turmeric .btn { margin-top: 30px; }
+  .harvest-fig figcaption { margin-top: 12px; font-size: 0.95rem; color: var(--leaf-soft); }
   .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 88px; }
   .steps img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); background: #0f352c; }
   .steps figcaption { margin-top: 14px; font-size: 1rem; color: #f1e7cf; }
   .steps strong { display: block; font-family: "Young Serif", Georgia, serif; font-weight: 400; font-size: 1.4rem; color: var(--gold); margin-bottom: 2px; }
-  .harvest-fig { margin: 0; }
-  .harvest-fig figcaption { margin-top: 12px; }
-  figure { margin: 0; }
+  .soon-note { margin-top: 40px; font-size: 1.1rem; color: #f1e7cf; max-width: 52ch; }
+  .soon-note a { color: var(--gold); }
+
+  /* organic */
+  .organic { background: var(--gold); color: var(--ink); padding: 84px 0; }
+  .organic .row { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .organic h2 { font-size: clamp(2.2rem, 4.6vw, 4rem); line-height: 1.03; letter-spacing: -0.015em; }
+  .organic p { font-size: 1.3rem; max-width: 30ch; }
+  .organic p + p { margin-top: 12px; }
+
+  /* message */
+  .message { background: var(--paper-deep); padding: 104px 0; }
+  .message .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
+  .message h2 { font-size: clamp(2.2rem, 4.2vw, 3.6rem); line-height: 1.05; }
+  .message .intro { margin-top: 20px; font-size: 1.2rem; color: var(--ink-soft); max-width: 32ch; }
+  .offer { list-style: none; padding: 0; margin: 36px 0 0; }
+  .offer li { padding: 18px 0; border-top: 1px solid #dcc994; }
+  .offer li:last-child { border-bottom: 1px solid #dcc994; }
+  .offer h3 { font-size: 1.35rem; }
+  .offer p { color: var(--ink-soft); margin-top: 2px; }
+  .mailto { margin-top: 24px; color: var(--ink-soft); }
+  .mailto a { color: var(--tomato); font-weight: 600; }
+  form { background: var(--paper); border-radius: var(--radius); padding: 32px; }
+  .field { margin-bottom: 20px; }
+  label { display: block; font-weight: 600; margin-bottom: 6px; }
+  input, select, textarea {
+    width: 100%; font: inherit; color: var(--ink); background: #fffdf6;
+    border: 1px solid #cdb98a; border-radius: var(--radius); padding: 12px 14px;
+  }
+  textarea { min-height: 130px; resize: vertical; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  form .btn { width: 100%; }
+  form .btn[disabled] { opacity: 0.6; cursor: default; }
+  .status { margin-top: 14px; min-height: 1.5em; font-weight: 500; }
+  .status.ok { color: var(--leaf); }
+  .status.bad { color: var(--tomato); }
+  .status a { color: inherit; }
 
   /* tomatoes */
   .tomatoes { padding: 104px 0 112px; }
   .tomatoes .head { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: end; }
   .tomatoes h2 { font-size: clamp(2.2rem, 4.2vw, 3.6rem); line-height: 1.05; color: var(--tomato); }
   .tomatoes .head p { font-size: 1.2rem; color: var(--ink-soft); max-width: 36ch; }
+  .tomatoes .head .btn { margin-top: 22px; }
   .kinds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 52px; }
   .kind img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); background: var(--paper-deep); }
   .kind h3 { font-size: 1.55rem; margin-top: 18px; }
@@ -93,19 +143,25 @@
   .foot .row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
   .foot .big { font-family: "Young Serif", Georgia, serif; font-size: clamp(2.4rem, 7vw, 5.4rem); line-height: 1; letter-spacing: -0.02em; }
   .foot .big .amp { color: #ffd166; }
-  .foot .where { font-size: 1.15rem; font-weight: 500; }
+  .foot .where { font-size: 1.15rem; font-weight: 500; text-align: right; }
+  .foot .where a { color: var(--paper); }
 
   @media (max-width: 860px) {
     body { font-size: 17px; }
     .wrap { padding: 0 20px; }
     .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 40px; padding-bottom: 72px; }
     .hero-photo { padding: 0 12%; }
-    .turmeric, .tomatoes { padding: 72px 0; }
-    .turmeric .grid { grid-template-columns: 1fr; gap: 40px; }
+    .turmeric, .message { padding: 72px 0; }
+    .tomatoes { padding: 72px 0; }
+    .organic { padding: 64px 0; }
+    .turmeric .grid, .message .grid, .organic .row { grid-template-columns: 1fr; gap: 40px; }
+    .organic .row { gap: 20px; }
     .tomatoes .head { grid-template-columns: 1fr; gap: 16px; }
     .kinds { grid-template-columns: 1fr; gap: 36px; margin-top: 36px; }
     .kind img { aspect-ratio: 4 / 3; }
     .steps { grid-template-columns: 1fr 1fr; gap: 28px 16px; margin-top: 56px; }
+    form { padding: 24px 20px; }
+    .foot .where { text-align: left; }
   }
 </style>
 </head>
@@ -120,7 +176,8 @@
   <section class="wrap hero">
     <div>
       <h1><span class="t1">Fresh turmeric.</span><br><span class="t2">Every kind of tomato.</span></h1>
-      <p class="lede">Fresh turmeric root and all varieties of tomatoes, especially heirloom and grape. From Boyds, Maryland.</p>
+      <p class="lede">Fresh turmeric root is ready now, in limited batches. Tomatoes are open for summer pre-order. From Boyds, Maryland.</p>
+      <a class="btn btn-red" href="#message">Drop us a message</a>
     </div>
     <div class="hero-photo">
       <img src="img/turmeric-root-cutout.webp" width="1267" height="1500" alt="A big hand of fresh turmeric root, orange and gold, standing in a green glass jar">
@@ -134,15 +191,17 @@
         <figcaption>A tray of fresh turmeric, cleaned and ready.</figcaption>
       </figure>
       <div>
-        <h2>Fresh turmeric</h2>
-        <p class="body">Whole turmeric root, not the powder from a store shelf. Bright orange all the way through.</p>
-        <p class="body">Grate it fresh into rice, soup or tea. Or do what we do: slice it, dry it and grind it.</p>
+        <h2>Fresh turmeric, ready now</h2>
+        <p class="body">Whole turmeric root from this past year's grow. Bright orange all the way through.</p>
+        <p class="body">Limited batches. When a batch is gone, it's gone.</p>
+        <p class="body">Pick it up in Boyds. Grate it fresh into rice, soup or tea. Or do what we do: slice it, dry it and grind it.</p>
+        <a class="btn btn-gold" href="#message" data-about="Fresh turmeric, pickup in Boyds">Ask for turmeric</a>
       </div>
     </div>
     <div class="wrap steps">
       <figure>
         <img src="img/turmeric-whole-root.jpg" width="1050" height="1400" loading="lazy" alt="A whole hand of fresh turmeric root on a white counter">
-        <figcaption><strong>Whole root</strong>Just as it comes, fingers and all.</figcaption>
+        <figcaption><strong>Whole root</strong>Ready now. Pickup in Boyds.</figcaption>
       </figure>
       <figure>
         <img src="img/turmeric-sliced.jpg" width="1050" height="1400" loading="lazy" alt="Thin slices of fresh turmeric, deep orange inside">
@@ -150,12 +209,69 @@
       </figure>
       <figure>
         <img src="img/turmeric-dried.jpg" width="1050" height="1400" loading="lazy" alt="Dried turmeric slices in a container">
-        <figcaption><strong>Dried</strong>Slices dried until they snap.</figcaption>
+        <figcaption><strong>Dried</strong>Coming soon.</figcaption>
       </figure>
       <figure>
         <img src="img/turmeric-powder.jpg" width="1050" height="1400" loading="lazy" alt="A glass jar of ground turmeric powder with a spoon and a strainer">
-        <figcaption><strong>Ground</strong>Ground and sifted into powder.</figcaption>
+        <figcaption><strong>Ground</strong>Coming soon.</figcaption>
       </figure>
+    </div>
+    <div class="wrap">
+      <p class="soon-note">Dried and ground turmeric, shipped to you, are coming soon. <a href="#message" data-about="Dried turmeric, tell me when it's ready">Drop a message</a> and we'll tell you when.</p>
+    </div>
+  </section>
+
+  <section class="organic" id="organic">
+    <div class="wrap row">
+      <h2>100% organic.<br>The real kind.</h2>
+      <div>
+        <p>Not store-shelf organic.</p>
+        <p>Our turmeric and tomatoes grow in natural soil, fed with compost.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="message" id="message">
+    <div class="wrap grid">
+      <div>
+        <h2>Drop us a message</h2>
+        <p class="intro">Tell us what you'd like. We'll write back to set up pickup in Boyds.</p>
+        <ul class="offer">
+          <li><h3>Fresh turmeric</h3><p>Ready now. Limited batches. Pickup in Boyds.</p></li>
+          <li><h3>Tomatoes</h3><p>Pre-order now for summer.</p></li>
+          <li><h3>Dried turmeric</h3><p>Coming soon. Ask and we'll tell you when.</p></li>
+        </ul>
+        <p class="mailto">Or email <a href="mailto:hello@turmericandtomato.com">hello@turmericandtomato.com</a></p>
+      </div>
+      <form id="msg-form" novalidate>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120">
+        </div>
+        <div class="field">
+          <label for="f-email">Your email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="200">
+        </div>
+        <div class="field">
+          <label for="f-about">What are you after?</label>
+          <select id="f-about" name="about">
+            <option>Fresh turmeric, pickup in Boyds</option>
+            <option>Tomatoes, summer pre-order</option>
+            <option>Dried turmeric, tell me when it's ready</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-message">Message</label>
+          <textarea id="f-message" name="message" required maxlength="3000" placeholder="How much you'd like, and when you could pick up."></textarea>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="f-fax">Leave this empty</label>
+          <input id="f-fax" name="company_fax" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="btn btn-red" type="submit">Send message</button>
+        <p class="status" id="msg-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 
@@ -163,7 +279,10 @@
     <div class="wrap">
       <div class="head">
         <h2>Tomatoes, all varieties</h2>
-        <p>Red, yellow, orange, striped and nearly black. Heirloom and grape tomatoes most of all.</p>
+        <div>
+          <p>Red, yellow, orange, striped and nearly black. Heirloom and grape tomatoes most of all. Pre-order now for summer.</p>
+          <a class="btn btn-red" href="#message" data-about="Tomatoes, summer pre-order">Pre-order tomatoes</a>
+        </div>
       </div>
       <div class="kinds">
         <div class="kind">
@@ -189,9 +308,60 @@
 <footer class="foot">
   <div class="wrap row">
     <div class="big">Turmeric <span class="amp">&amp;</span> Tomato</div>
-    <div class="where">Boyds, Maryland</div>
+    <div class="where">Boyds, Maryland<br><a href="mailto:hello@turmericandtomato.com">hello@turmericandtomato.com</a></div>
   </div>
 </footer>
+
+<script>
+(function () {
+  var ENDPOINT = "https://turmericandtomato-message.static-ad-qa-test.workers.dev/message";
+  var loadedAt = Date.now();
+  var form = document.getElementById("msg-form");
+  var status = document.getElementById("msg-status");
+  var about = document.getElementById("f-about");
+  var button = form.querySelector("button");
+
+  // A button elsewhere on the page can pick the subject before jumping to the form.
+  document.querySelectorAll("a[data-about]").forEach(function (a) {
+    a.addEventListener("click", function () { about.value = a.getAttribute("data-about"); });
+  });
+
+  function say(text, kind, html) {
+    status.className = "status" + (kind ? " " + kind : "");
+    if (html) status.innerHTML = text; else status.textContent = text;
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var data = {
+      name: form.name.value.trim(),
+      email: form.email.value.trim(),
+      about: about.value,
+      message: form.message.value.trim(),
+      company_fax: form.company_fax.value,
+      page: location.pathname,
+      elapsed_ms: Date.now() - loadedAt
+    };
+    if (data.name.length < 2) { say("Please add your name.", "bad"); form.name.focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(data.email)) { say("Please check your email address.", "bad"); form.email.focus(); return; }
+    if (data.message.length < 2) { say("Please write a short message.", "bad"); form.message.focus(); return; }
+
+    button.disabled = true;
+    say("Sending…");
+    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
+      .then(function (res) { return res.json().then(function (body) { return { ok: res.ok && body.ok, body: body }; }); })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.body && r.body.error || "failed");
+        form.reset();
+        say("Thanks. We got your message and will write back soon.", "ok");
+      })
+      .catch(function () {
+        say('That did not send. Please email <a href="mailto:hello@turmericandtomato.com">hello@turmericandtomato.com</a> instead.', "bad", true);
+      })
+      .then(function () { button.disabled = false; });
+  });
+})();
+</script>
 
 </body>
 </html>

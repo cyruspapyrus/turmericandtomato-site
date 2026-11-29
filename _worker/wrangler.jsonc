@@ -1,0 +1,16 @@
+{
+  // Message form backend for turmericandtomato.com (static site on GitHub Pages).
+  // Deploys to turmericandtomato-message.<subdomain>.workers.dev. Every message is saved in KV, then emailed.
+  "name": "turmericandtomato-message",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  "kv_namespaces": [{ "binding": "MESSAGES", "id": "18c82d8fddea433285ccb5f747aed654" }],
+  "vars": {
+    "MAIL_TO": "hello@turmericandtomato.com",
+    "MAIL_FROM": "Turmeric & Tomato website <leads@copia.co>"
+  }
+  // Secret (wrangler secret put): RESEND_API_KEY, a sending-only key for copia.co
+}

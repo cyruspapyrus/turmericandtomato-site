@@ -1,0 +1,10 @@
+{
+  "name": "turmericandtomato-message",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "npx wrangler@4 deploy",
+    "tail": "npx wrangler@4 tail",
+    "messages": "npx wrangler@4 kv key list --binding MESSAGES --remote --prefix msg:"
+  }
+}

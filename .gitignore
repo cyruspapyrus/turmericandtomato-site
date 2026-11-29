@@ -1,0 +1,3 @@
+_worker/.wrangler/
+_worker/node_modules/
+.DS_Store
